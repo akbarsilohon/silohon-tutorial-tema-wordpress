@@ -21,7 +21,7 @@ img{
 }
 a{
     text-decoration: none;
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
 }
 .fast_header{
     width: 100%;
@@ -55,7 +55,7 @@ a{
     border: none;
 }
 .menu_open svg{
-    fill: var(--slt-main-color);
+    fill: var(--silohon-main-color);
     transition: transform .3s ease;
 }
 .menu_open:hover svg{
@@ -86,7 +86,7 @@ a{
     align-items: center;
     justify-content: space-between;
     padding: 15px;
-    background: var(--slt-main-color);
+    background: var(--silohon-main-color);
 }
 .slt_flx_hm{
     color: #fff;
@@ -137,7 +137,7 @@ a{
     justify-content: center;
     padding: 0 10px;
     border: 0;
-    background: var(--slt-main-color);
+    background: var(--silohon-main-color);
     cursor: pointer;
 }
 .slt_search_submit svg{
@@ -162,10 +162,10 @@ a{
     transition: color .2s ease;
 }
 .flexMenu li a:hover{
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
 }
 .flexMenu li.current-menu-item > a{
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
     font-weight: 700;
 }
 .slt_overlay{
@@ -243,7 +243,7 @@ a{
     gap: 5px;
 }
 .slt_wgts svg{
-    fill: var(--slt-main-color);
+    fill: var(--silohon-main-color);
     width: 12px;
     height: 12px;
 }
@@ -254,7 +254,7 @@ a{
     width: 5px;
     height: 5px;
     border-radius: 50%;
-    background-color: var(--slt-main-color);
+    background-color: var(--silohon-main-color);
 }
 .sltf_gotar{
     color: #000;
@@ -269,14 +269,14 @@ a{
     margin-bottom: 10px;
 }
 .slt_first_catlink{
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
     font-weight: 600;
     font-size: 12px;
 }
 .slt_first_cat svg{
     width: 14px;
     height: 14px;
-    fill: var(--slt-main-color);
+    fill: var(--silohon-main-color);
 }
 .slt_blog_child{
     display: flex;
@@ -322,7 +322,7 @@ a{
     position: absolute;
     top: 10px;
     left: 10px;
-    background-color: var(--slt-main-color);
+    background-color: var(--silohon-main-color);
     color: #fff;
     padding: 5px 15px;
     font-size: 12px;
@@ -333,7 +333,7 @@ a{
     transition: ease-in-out 0.3s;
 }
 .slt_child_title_link:hover{
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
 }
 .slt_child_title{
     font-size:20px;
@@ -359,15 +359,15 @@ a{
 }
 .slt_pagination .page-numbers{
     padding: 5px 15px;
-    border: 2px solid var(--slt-main-color);
+    border: 2px solid var(--silohon-main-color);
     border-radius: 5px;
     font-size: 13px;
     color: #fff;
-    background-color: var(--slt-main-color);
+    background-color: var(--silohon-main-color);
 }
 .slt_pagination .page-numbers.current{
-    border: 2px solid var(--slt-main-color);
-    color: var(--slt-main-color);
+    border: 2px solid var(--silohon-main-color);
+    color: var(--silohon-main-color);
     background-color: #fff;
 }
 
@@ -412,7 +412,7 @@ a{
     transition:color .2s ease;
 }
 .menuFooter li a:hover{
-    color:var(--slt-main-color);
+    color:var(--silohon-main-color);
 }
 .slt_fbottom{
     width:100%;
@@ -447,7 +447,7 @@ a{
     font-weight:700;
     line-height:1;
     margin:0 0 15px;
-    color:var(--slt-main-color);
+    color:var(--silohon-main-color);
 }
 ._404_second_title{
     font-size:28px;
@@ -465,7 +465,7 @@ a{
 ._404_button{
     display:inline-block;
     padding:12px 24px;
-    background:var(--slt-main-color);
+    background:var(--silohon-main-color);
     color:#fff;
     font-size:14px;
     font-weight:600;
@@ -474,7 +474,7 @@ a{
     transition:background .2s ease;
 }
 ._404_button:hover{
-    background:var(--slt-main-color);
+    background:var(--silohon-main-color);
 }
 
 /* Nothing posts */
@@ -496,7 +496,7 @@ a{
     align-items:center;
     justify-content:center;
     background:#f3e8ff;
-    color:var(--slt-main-color);
+    color:var(--silohon-main-color);
     border-radius:50%;
     margin-bottom:20px;
 }
@@ -545,14 +545,14 @@ a{
     box-sizing:border-box;
 }
 .slt_search_input:focus{
-    border-color:var(--slt-main-color);
+    border-color:var(--silohon-main-color);
 }
 .slt_search_button{
     height:42px;
     padding:0 18px;
     border:0;
     border-radius:6px;
-    background:var(--slt-main-color);
+    background:var(--silohon-main-color);
     color:#fff;
     font-size:14px;
     font-weight:600;
@@ -561,7 +561,7 @@ a{
     transition:background .2s ease;
 }
 .slt_search_button:hover{
-    background:var(--slt-main-color);
+    background:var(--silohon-main-color);
 }
 
 /* Single Posts ==================== */
@@ -643,7 +643,7 @@ a.slsUthUri{
     margin-bottom: 5px;
     font-weight: 600;
     font-size: 13px;
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
 }
 .slt_singularcover{
     width: 100%;
@@ -704,11 +704,11 @@ a.slsUthUri{
     margin-bottom: 10px;
 }
 .slt_singular_content li::marker {
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
     font-weight: bold;
 }
 .slt_singular_content blockquote {
-    border-left: 4px solid var(--slt-main-color);
+    border-left: 4px solid var(--silohon-main-color);
     padding-left: 20px;
     margin: 30px 0;
     font-style: italic;
@@ -760,7 +760,7 @@ a.slsUthUri{
     padding: 3px 6px;
     border-radius: 4px;
     background: #eeeeee;
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
     font-size: 0.9em;
 }
 .slt_singular_content table {
@@ -798,15 +798,15 @@ a.slsUthUri{
     display: flex;
     align-items: center;
     gap: 5px;
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
     padding: 6px 15px;
     border-radius: 5px;
-    border: 1px solid var(--slt-main-color);
+    border: 1px solid var(--silohon-main-color);
 }
 .slt_singtag svg{
     width: 11px;
     height: 11px;
-    fill: var(--slt-main-color);
+    fill: var(--silohon-main-color);
 }
 .slt_rofidanwage{
     display: block;
@@ -847,7 +847,7 @@ a.slsUthUri{
     font-size: 16px;
 }
 .slt_jaloksugih:hover{
-    color: var(--slt-main-color);
+    color: var(--silohon-main-color);
 }
 
 
@@ -906,7 +906,7 @@ a.slsUthUri{
         font-size: 16px;
     }
     .slt_singular_content li::marker {
-        color: var(--slt-main-color);
+        color: var(--silohon-main-color);
         font-weight: bold;
     }
     .slt_singular_content img{
