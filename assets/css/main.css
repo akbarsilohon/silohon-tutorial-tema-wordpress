@@ -808,20 +808,20 @@ a.slsUthUri{
     height: 11px;
     fill: var(--silohon-main-color);
 }
-.slt_rofidanwage{
+.slt_related_section_title{
     display: block;
     margin-bottom: 1rem;
 }
-.slt_rofisugeh{
+.slt_reated_loop{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
 }
-.slt_rofi_keluarnegeri{
+.slt_related_card{
     display: flex;
     flex-direction: column;
 }
-.slt_rofingocok{
+.slt_rethumb_link{
     display: block;
     width: 100%;
     aspect-ratio: 16/9;
@@ -829,24 +829,24 @@ a.slsUthUri{
     border-radius: 8px;
     margin-bottom: 10px;
 }
-.slt_rofiin{
+.slt_rethumb_img{
     transition: ease-in-out 0.3s;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
 }
-.slt_rofingocok:hover .slt_rofiin{
+.slt_rethumb_link:hover .slt_rethumb_img{
     transform: scale(1.05);
 }
-.slt_jaloksugih{
+.slt_loop_relink{
     color: #000;
     transition: ease-in-out 0.3s;
 }
-.slt_wajib_zakat{
+.slt_retitle_small{
     font-size: 16px;
 }
-.slt_jaloksugih:hover{
+.slt_loop_relink:hover{
     color: var(--silohon-main-color);
 }
 
